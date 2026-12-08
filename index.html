@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101126">
+  <meta name="description" content="Chatgpt Custom - studio produksi konten AI">
+  <title>Chatgpt Custom</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="logo">✦</div><div><strong>Chatgpt Custom</strong><small>AI CONTENT STUDIO</small></div></div>
+    <button class="avatar" aria-label="Profil">CC</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">YOUR CREATIVE AI WORKSPACE</span>
+      <h1>Wujudkan ide jadi <span>konten luar biasa.</span></h1>
+      <p>Studio kreatif AI untuk merancang video, gambar, suara, cerita, dan konten media sosial.</p>
+      <button class="primary" data-open="prompt">＋ Buat proyek baru</button>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><span class="eyebrow">WORKSPACE</span><h2>AI Tools</h2></div><span class="count">10 TOOLS</span></div>
+      <div class="tools-grid" id="toolsGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><span class="eyebrow">QUICK START</span><h2>Mulai berkarya</h2></div></div>
+      <div class="quick-card">
+        <div class="quick-icon">🎬</div><div class="quick-copy"><strong>AI Scene Director</strong><p>Susun ide menjadi adegan video yang terstruktur.</p></div>
+        <button class="arrow" data-open="prompt">→</button>
+      </div>
+      <div class="quick-card">
+        <div class="quick-icon">🛠️</div><div class="quick-copy"><strong>Restoration Studio</strong><p>Rancang video restorasi dari awal hingga akhir.</p></div>
+        <button class="arrow" data-open="restoration">→</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><span class="eyebrow">YOUR WORK</span><h2>Proyek terbaru</h2></div><button class="text-btn" data-open="projects">Lihat semua</button></div>
+      <div id="recentProjects" class="projects-empty">Belum ada proyek. Buat proyek pertamamu sekarang.</div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-tab="home"><span>⌂</span>Beranda</button>
+    <button class="nav-item" data-tab="tools"><span>✣</span>Tools</button>
+    <button class="nav-item" data-tab="projects"><span>▤</span>Proyek</button>
+    <button class="nav-item" data-tab="settings"><span>⚙</span>Pengaturan</button>
+  </nav>
+
+  <dialog id="appDialog">
+    <div class="dialog-head"><strong id="dialogTitle">Buat proyek</strong><button id="closeDialog" class="close">✕</button></div>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
